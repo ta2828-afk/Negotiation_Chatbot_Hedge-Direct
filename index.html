@@ -505,7 +505,7 @@ var KW_ABUSIVE = [
   "fuck","shit","bitch","asshole","idiot","stupid",
   "scam","fraud","cheat","crap","moron","dumb"
 ];
-// FIX: expanded walkaway bank (Aastha's suggestion)
+// FIX: expanded walkaway bank
 var KW_WALKAWAY = [
   // classic walk-away phrases
   "not interested","forget it","never mind","no deal","no thanks","no thank you",
@@ -752,7 +752,7 @@ function px(t) {
   if (m) return parseFloat(m[1]);
 
   // Bare numbers — only if offer-context words present
-  // Cap at 3 digits (999) without $ sign — matches Aastha's observation
+  // Cap at 3 digits (999) without $ sign
   // Context-sensitive bare number parsing — no arbitrary cap
   // Block numbers that appear in comparison/past-tense context
   var blockPatterns = [
